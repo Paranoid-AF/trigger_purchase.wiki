@@ -11,15 +11,20 @@ trigger_purchase 是一个让地图制作者更便捷地对玩家比分进行操
 
 ## 为地图引入脚本
 创建一个地图，并编译，在 `svencoop/maps` 下找到该地图的 `.bsp` 文件，找到同名的 `.cfg` 文件，没有就创建。比如地图名为 `touhou_hakureijinja.bsp`，则创建 `touhou_hakureijinja.cfg`。
+
 ### 如果你的地图没有自定义脚本 (大部分情况)
 在 上面创建的 `.cfg` 文件中，另起一行，输入：
+
 ```
 map_script trigger_purchase/INIT
 ```
+
 ### 如果你为地图加入过其它脚本 (高级用户)
 在你加入的脚本中（脚本路径可以在上面的同名 `.cfg` 文件中找到，即 map_script 后面的内容并在前面加上 `/svencoop/scripts/maps`），通过 `#include` 引入 `trigger_purchase/Activate`（具体路径可能因文件相对位置不同而异，这里是相对路径），然后在 `void MapInit()` 函数中加入 `Trigger_Purchase::Activate();`。
+
 ## 添加实体
 在地图编辑器中，添加名为 `trigger_purchase` 的实体。
+
 这个实体会有以下属性：
 
 名称 | 类型 | 解释
@@ -41,12 +46,14 @@ Score to cost | 浮点树(允许小数) | 触发该实体需要的分数，分�
 ![Guide on How to Add .fgd](https://github.com/Paranoid-AF/EccoWikiAssets/raw/master/tPurchase_process_CN.png)
 
 总之，在一开始触发的实体、执行指令后，根据条件的不同，会分情况进行下一步操作。
+
 那么该怎么使用呢？这里举个例子，尚且算是抛砖引玉了。
 
 ![Guide on How to Add .fgd](https://github.com/Paranoid-AF/EccoWikiAssets/raw/master/tPurchase_example_CN.png)
 
 # Echo 指令
 值得一提的是，上面的 **“指令”** 并非 SC 的 CVAR，而是脚本内置的指令系统。这套指令系统在 [Ecco](https://github.com/Paranoid-AF/Ecco) 中用到过，但这里是精简的版本，只保留命令行的部分，因此不必了解太多。
+
 唯一需要注意的是，你可能会遇到需要执行多行指令的情况。那么用分割线 `|` 分隔开多行指令即可（为了美观，你可以在分割线前后加上空格，不会对指令效果产生影响）。如果需要用到分割线怎么办呢？在前面加上一个反斜杠即可，即 `\|`。
 
 ## 指令列表
