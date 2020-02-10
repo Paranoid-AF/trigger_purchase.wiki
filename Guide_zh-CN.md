@@ -13,7 +13,7 @@ trigger_purchase 是一个让地图制作者更便捷地对玩家比分进行操
 创建一个地图，并编译，在 `svencoop/maps` 下找到该地图的 `.bsp` 文件，找到同名的 `.cfg` 文件，没有就创建。比如地图名为 `touhou_hakureijinja.bsp`，则创建 `touhou_hakureijinja.cfg`。
 
 ### 如果你的地图没有自定义脚本 (大部分情况)
-在 上面创建的 `.cfg` 文件中，另起一行，输入：
+在上面创建的 `.cfg` 文件中，另起一行，输入：
 
 ```
 map_script trigger_purchase/INIT
