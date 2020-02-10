@@ -57,7 +57,6 @@ So how should we make use of this? Well, I've got an example for 'ya.
 
 ![Guide on How to Add .fgd](https://github.com/Paranoid-AF/EccoWikiAssets/raw/master/tPurchase_example_EN.png)
 
-# Echo 指令
 # Echo Command
 It should be clear that the **"command"** above is not CVAR of Sven Co-op. This command system was used in [Ecco](https://github.com/Paranoid-AF/Ecco), but here's the mini version. All you need to know is right ahead.
 
