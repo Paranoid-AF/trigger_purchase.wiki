@@ -47,7 +47,7 @@ Score to cost | Float | Scores required to trigger this entity, and the scores w
 
 You may feel confused about the process - that's OK, here's a flow chart for you:
 
-![Guide on How to Add .fgd](https://github.com/Paranoid-AF/EccoWikiAssets/raw/master/tPurchase_process_CN.png)
+![Guide on How to Add .fgd](https://github.com/Paranoid-AF/EccoWikiAssets/raw/master/tPurchase_process_EN.png)
 
 **Note:** For ease of expression, it's not made clear. But keep in mind that if the very first command was not executed successfully, then the entity `Entity (Success)` will also not be triggered, and scores will not be deducted.
 
@@ -55,7 +55,7 @@ Anyway, it's just about different operations for different scenarios.
 
 So how should we make use of this? Well, I've got an example for 'ya.
 
-![Guide on How to Add .fgd](https://github.com/Paranoid-AF/EccoWikiAssets/raw/master/tPurchase_example_CN.png)
+![Guide on How to Add .fgd](https://github.com/Paranoid-AF/EccoWikiAssets/raw/master/tPurchase_example_EN.png)
 
 # Echo 指令
 # Echo Command
