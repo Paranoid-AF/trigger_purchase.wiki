@@ -36,11 +36,11 @@ Name | Type | Description
 Name | Entity Name  | The name of the current entity.
 Target (Success) | Entity Name | Entity to trigger immediately if possible.
 Target (Later) | Entity Name | Entity to trigger after some time.
-Target (Command Error) | Entity Name | Entity to trigger if error occurs.
+Target (Command Error) | Entity Name | Entity to trigger if error occurrs.
 Target (Not Enough Score) | Entity Name | Entity to trgger if player doesn't have enough score.
 Echo command to execute immediately | String | Command to execute immediately if possible.
 Echo command to execute later | String | Command to execute after some time.
-Echo command to execute on error | String | Command to execute if error occurs.
+Echo command to execute on error | String | Command to execute if error occurrs.
 Echo command to execute on not enough score | String | Command to execute if player doesn't have enough score.
 Interval for later command (second) | Float | That “some time” mentioned above.
 Score to cost | Float | Scores required to trigger this entity, and the scores will only be deducted if the player has enough score and the first command is executed successfully.
@@ -60,7 +60,7 @@ So how should we make use of this? Well, I've got an example for 'ya.
 # Echo Command
 It should be clear that the **"command"** above is not CVAR of Sven Co-op. This command system was used in [Ecco](https://github.com/Paranoid-AF/Ecco), but here's the mini version. All you need to know is right ahead.
 
-The only thing that varies is that you could splite multiple commands with `|`, for ease of access (Well you could add some whitespace for readability, it does't matter). But what if we need to use `|`? Just use a backslash: `\|`.
+The only thing that varies is that you could split multiple commands with `|`, for ease of access (Well you could add some whitespace for readability, it does't matter). But what if we need to use `|`? Just use a backslash: `\|`.
 
 ## Command List
 **Note:** Arguments wrapped with `[]` is required, while those wrapped with `()` is optional.
