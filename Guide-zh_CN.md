@@ -56,6 +56,9 @@ Score to cost | 浮点数(允许小数) | 触发该实体需要的分数，分�
 
 ![Guide on How to Add .fgd](https://github.com/Paranoid-AF/EccoWikiAssets/raw/master/tPurchase_example_CN.png)
 
+## Demo
+[这里有个 Demo](https://github.com/Paranoid-AF/EccoWikiAssets/raw/master/tpurchase_demo.rmf)，如果你需要的话。
+
 # Echo 指令
 值得一提的是，上面的 **“指令”** 并非 SC 的 CVAR，而是脚本内置的指令系统。这套指令系统在 [Ecco](https://github.com/Paranoid-AF/Ecco) 中用到过，但这里是精简的版本，只保留命令行的部分，因此不必了解太多。
 
