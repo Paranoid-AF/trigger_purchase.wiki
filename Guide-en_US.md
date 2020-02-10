@@ -29,7 +29,6 @@ Remember to keep that `svencoop/scripts/maps/trigger_purchase` folder and the `.
 ## Adding the Entity
 In your mapping software, add a `trigger_purchase` entity.
 
-这个实体会有以下属性：
 This entity will contain the following properties.
 
 Name | Type | Description
