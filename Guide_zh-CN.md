@@ -45,6 +45,8 @@ Score to cost | 浮点树(允许小数) | 触发该实体需要的分数，分�
 
 ![Guide on How to Add .fgd](https://github.com/Paranoid-AF/EccoWikiAssets/raw/master/tPurchase_process_CN.png)
 
+**注：**这里为了表达方便，没有指明。但是请留意如果一开始的命令执行出错，那么 `Entity (Success)` 这个实体也不会被触发，分数也不会被扣除。
+
 总之，在一开始触发的实体、执行指令后，根据条件的不同，会分情况进行下一步操作。
 
 那么该怎么使用呢？这里举个例子，尚且算是抛砖引玉了。
