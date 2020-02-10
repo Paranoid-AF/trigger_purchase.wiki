@@ -10,9 +10,6 @@ trigger_purchase is a custom point entity for mappers to make use of player scor
 
 ![Guide on How to Add .fgd](https://github.com/Paranoid-AF/EccoWikiAssets/raw/master/tPurchase_guide_hammer.png)
 
-## Demo
-[We have a demo for you](https://github.com/Paranoid-AF/EccoWikiAssets/raw/master/tpurchase_demo.rmf) if it's necessary.
-
 ## Add the Script to Your Map
 Create a map and compile, find its `.bsp` file in `svencoop/maps`, and open the `.cfg` file with the same name (create one if it doesn't exist). For example, if the map name is `touhou_hakureijinja.bsp`, then create `touhou_hakureijinja.cfg`
 
@@ -50,7 +47,7 @@ Score to cost | Float | Scores required to trigger this entity, and the scores w
 
 You may feel confused about the process - that's OK, here's a flow chart for you:
 
-![Guide on How to Add .fgd](https://github.com/Paranoid-AF/EccoWikiAssets/raw/master/tPurchase_process_EN.png)
+![How it works](https://github.com/Paranoid-AF/EccoWikiAssets/raw/master/tPurchase_process_EN.png)
 
 **Note:** For ease of expression, it's not made clear. But keep in mind that if the very first command was not executed successfully, then the entity `Entity (Success)` will also not be triggered, and scores will not be deducted.
 
@@ -58,7 +55,10 @@ Anyway, it's just about different operations for different scenarios.
 
 So how should we make use of this? Well, I've got an example for 'ya.
 
-![Guide on How to Add .fgd](https://github.com/Paranoid-AF/EccoWikiAssets/raw/master/tPurchase_example_EN.png)
+![A brief example](https://github.com/Paranoid-AF/EccoWikiAssets/raw/master/tPurchase_example_EN.png)
+
+## Demo
+[We have a demo for you](https://github.com/Paranoid-AF/EccoWikiAssets/raw/master/tpurchase_demo.rmf) if it's necessary.
 
 # Echo Command
 It should be clear that the **"command"** above is not CVAR of Sven Co-op. This command system was used in [Ecco](https://github.com/Paranoid-AF/Ecco), but here's the mini version. All you need to know is right ahead.
