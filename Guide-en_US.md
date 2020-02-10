@@ -10,6 +10,9 @@ trigger_purchase is a custom point entity for mappers to make use of player scor
 
 ![Guide on How to Add .fgd](https://github.com/Paranoid-AF/EccoWikiAssets/raw/master/tPurchase_guide_hammer.png)
 
+## Demo
+[We have a demo for you](https://github.com/Paranoid-AF/EccoWikiAssets/raw/master/tpurchase_demo.rmf) if it's necessary.
+
 ## Add the Script to Your Map
 Create a map and compile, find its `.bsp` file in `svencoop/maps`, and open the `.cfg` file with the same name (create one if it doesn't exist). For example, if the map name is `touhou_hakureijinja.bsp`, then create `touhou_hakureijinja.cfg`
 
