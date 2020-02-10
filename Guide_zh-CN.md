@@ -42,7 +42,7 @@ Echo command to execute later | 字符串 | 在一定时间后要执行的指令
 Echo command to execute on error | 字符串 | 在一开始执行的指令出错后执行的指令
 Echo command to execute on not enough score | 字符串 | 在玩家分数不够时执行的指令
 Interval for later command (second) | 浮点数(允许小数) | 上述的“一定时间”
-Score to cost | 浮点树(允许小数) | 触发该实体需要的分数，分数足够并且执行成功才会被扣除
+Score to cost | 浮点数(允许小数) | 触发该实体需要的分数，分数足够并且执行成功才会被扣除
 
 你可能会对这个流程感到疑惑——这是正常的，因此这里有一张流程图：
 
