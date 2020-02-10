@@ -22,6 +22,9 @@ map_script trigger_purchase/INIT
 ### 如果你为地图加入过其它脚本 (高级用户)
 在你加入的脚本中（脚本路径可以在上面的同名 `.cfg` 文件中找到，即 map_script 后面的内容并在前面加上 `/svencoop/scripts/maps`），通过 `#include` 引入 `trigger_purchase/Activate`（具体路径可能因文件相对位置不同而异，这里是相对路径），然后在 `void MapInit()` 函数中加入 `Trigger_Purchase::Activate();`。
 
+## 发布地图时你需要做的
+将 `svencoop/scripts/maps/trigger_purchase` 文件夹一并打包，同时记得包含 `.cfg` 文件，并且在 `.res` 文件中加入你可能用到的模型、声音。
+
 ## 添加实体
 在地图编辑器中，添加名为 `trigger_purchase` 的实体。
 
